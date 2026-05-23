@@ -1,0 +1,8 @@
+{
+  "name": "Invoice & Inventori",
+  "description": "Sistem pembuatan faktur penjualan (invoice) terintegrasi dengan manajemen stok inventori barang otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
